@@ -1,0 +1,72 @@
+div.dashboard-widget-zabbix_dashboard_header {
+    padding: 0;
+}
+
+div.dashboard-widget-zabbix_dashboard_header .dashboard-header {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 4px;
+    width: 100%;
+    min-height: 100%;
+    padding: 6px 0;
+    background: transparent;
+}
+
+div.dashboard-widget-zabbix_dashboard_header .dashboard-header.is-left {
+    align-items: flex-start;
+    text-align: left;
+}
+
+div.dashboard-widget-zabbix_dashboard_header .dashboard-header.is-center {
+    align-items: center;
+    text-align: center;
+}
+
+div.dashboard-widget-zabbix_dashboard_header .dashboard-header.is-right {
+    align-items: flex-end;
+    text-align: right;
+}
+
+div.dashboard-widget-zabbix_dashboard_header .header-title {
+    font-weight: 700;
+    line-height: 1.2;
+    letter-spacing: 0.02em;
+}
+
+div.dashboard-widget-zabbix_dashboard_header .header-subtitle {
+    line-height: 1.35;
+    opacity: 0.72;
+}
+
+div.dashboard-widget-zabbix_dashboard_header .header-divider {
+    width: 100%;
+    height: 1px;
+    margin-top: 8px;
+    background: currentColor;
+    opacity: 0.18;
+}
+
+div.dashboard-widget-zabbix_dashboard_header .dashboard-header.is-small .header-title {
+    font-size: 14px;
+}
+
+div.dashboard-widget-zabbix_dashboard_header .dashboard-header.is-small .header-subtitle {
+    font-size: 11px;
+}
+
+div.dashboard-widget-zabbix_dashboard_header .dashboard-header.is-medium .header-title {
+    font-size: 18px;
+}
+
+div.dashboard-widget-zabbix_dashboard_header .dashboard-header.is-medium .header-subtitle {
+    font-size: 12px;
+}
+
+div.dashboard-widget-zabbix_dashboard_header .dashboard-header.is-large .header-title {
+    font-size: 24px;
+}
+
+div.dashboard-widget-zabbix_dashboard_header .dashboard-header.is-large .header-subtitle {
+    font-size: 13px;
+}

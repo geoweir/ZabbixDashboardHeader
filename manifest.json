@@ -1,0 +1,19 @@
+{
+    "manifest_version": 2.0,
+    "id": "zabbix_dashboard_header",
+    "type": "widget",
+    "name": "Dashboard Header",
+    "namespace": "ZabbixDashboardHeader",
+    "version": "1.0.0",
+    "author": "geo",
+    "actions": {
+        "widget.zabbix_dashboard_header.view": {
+            "class": "WidgetView"
+        }
+    },
+    "assets": {
+        "css": [
+            "widget.css"
+        ]
+    }
+}
