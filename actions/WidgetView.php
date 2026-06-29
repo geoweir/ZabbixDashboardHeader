@@ -36,7 +36,7 @@ class WidgetView extends CControllerDashboardWidgetView {
         }
 
         $this->setResponse(new CControllerResponseData([
-            'name' => $this->getInput('name', $this->widget->getName()),
+            'name' => '',
             'fields_values' => $fields_values,
             'user' => [
                 'debug_mode' => $this->getDebugMode()

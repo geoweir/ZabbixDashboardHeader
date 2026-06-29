@@ -2,6 +2,23 @@ div.dashboard-widget-zabbix_dashboard_header {
     padding: 0;
 }
 
+/*
+ * Zabbix renders the native widget title bar as a sibling of our contents node.
+ * Use :has() on the shared container so this widget can suppress that chrome only
+ * for its own instances.
+ */
+div.dashboard-grid-widget-container:has(> div.dashboard-grid-widget-contents.dashboard-widget-zabbix_dashboard_header) > div.dashboard-grid-widget-header,
+div.dashboard-grid-widget-container:has(> div.dashboard-grid-widget-contents.dashboard-widget-zabbix_dashboard_header) > div.dashboard-widget-header,
+div.dashboard-grid-widget-container:has(> div.dashboard-grid-widget-contents.dashboard-widget-zabbix_dashboard_header) > div.dashboard-widget-head {
+    display: none !important;
+}
+
+div.dashboard-grid-widget-container:has(> div.dashboard-grid-widget-contents.dashboard-widget-zabbix_dashboard_header) > div.dashboard-grid-widget-contents,
+div.dashboard-grid-widget-container:has(> div.dashboard-widget-zabbix_dashboard_header) > div.dashboard-widget-contents {
+    top: 0 !important;
+    height: 100% !important;
+}
+
 div.dashboard-widget-zabbix_dashboard_header .dashboard-header {
     display: flex;
     flex-direction: column;
